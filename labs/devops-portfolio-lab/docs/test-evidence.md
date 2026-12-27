@@ -13,9 +13,15 @@ Environment: Python 3.12.16, FastAPI 0.141.1, Uvicorn 0.52.1, HTTPX 0.28.1, PyYA
 - Installed all declared development dependencies into a fresh Python virtual environment; `ruff check .`, all six API tests and the static config checker passed again. Ruff version: 0.11.13.
 - Python tests emitted a Starlette deprecation warning for the HTTPX TestClient transport; all six tests passed.
 
+## GitHub hosted CI, run #1
+
+- Lint, all six API tests, static configuration checks, Compose config validation and Docker image build passed.
+- The container smoke step failed on its initial readiness request (curl exit 56, connection reset before Uvicorn started). This is consistent with a startup race, not a completed smoke test.
+- The revised workflow uses a bounded readiness retry covering connection resets and refused connections, before application HTTP, metrics and non-root checks. Hosted [CI run #2](https://github.com/Imadlhannouni/Imadlhannouni/actions/runs/52134109670) completed successfully: dependency installation, lint, six API tests, static configuration checks, Compose config validation, Docker image build and container smoke (readiness, normal HTTP, metrics and non-root UID) passed.
+
 ## Still to verify
 
-- Docker and kubectl were not installed in the preparation environment. Image build, container health/non-root runtime, Compose startup, live Prometheus/Grafana, Kubernetes scheduling and rollback, and the GitHub Actions workflow were therefore not run.
+- Docker and kubectl were not installed in the preparation environment. Hosted CI run #2 validated Compose config, the image build and the API container smoke test. The full Compose services stack, live Prometheus/Grafana, Kubernetes scheduling and rollback were not executed and still require verification.
 - The static configuration script checks consistency; it is not a substitute for Compose parsing or a Kubernetes server-side schema/runtime check.
 
 Run the README's exercises on a local Docker-capable workstation. Collect your own evidence and modify this record with the dated commands and results. Keep logs free of sensitive hostnames, emails, tokens, paths and other identifying data before publishing.
