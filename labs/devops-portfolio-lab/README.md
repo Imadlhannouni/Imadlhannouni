@@ -1,5 +1,7 @@
 # DevOps Portfolio Lab
 
+[![DevOps portfolio lab CI](https://github.com/Imadlhannouni/Imadlhannouni/actions/workflows/devops-portfolio-lab.yml/badge.svg?branch=main)](https://github.com/Imadlhannouni/Imadlhannouni/actions/runs/52134109670)
+
 An **independent local learning lab** that demonstrates how a small stateless API can be tested, packaged, deployed, monitored and rolled back. The application is intentionally simple so the focus is infrastructure rather than business logic.
 
 > **AI-assisted implementation:** the initial code and documentation were prepared with AI assistance. No private or team-project code, environment, credentials or production data were used. This is a learning project, not a commercial production system. Review, run and explain the lab yourself before describing it as your own practical experience.
@@ -184,7 +186,7 @@ The workflow has read-only repository permissions, does not push an image, and h
 
 ## Evidence and verification status
 
-The initial implementation was checked in the preparation environment. See [test evidence](docs/test-evidence.md) for what passed and what remains unverified. Docker, a Kubernetes cluster and the Grafana/Prometheus stack were not available in that environment. The steps above are reproducible instructions, not proof those components have already run.
+The initial implementation was checked in the preparation environment. See [test evidence](docs/test-evidence.md) for what passed and what remains unverified. The hosted GitHub Actions run passed lint, API tests, configuration checks, Docker build and a non-root container smoke test. The full Compose monitoring stack and a live Kubernetes cluster still need to be run locally. The instructions above are not proof of live Grafana or Kubernetes execution.
 
 ## Learning checklist before presenting it in an interview
 
