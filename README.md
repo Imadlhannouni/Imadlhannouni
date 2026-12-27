@@ -1,65 +1,30 @@
-<!-- ======================= CONFIG (invisible) ======================= 
-PROFILE_NAME=Imad Lhannouni
-PROFILE_USERNAME=Imadlhannouni
-PROFILE_EMAIL=lhannouni05@gmail.com
-PROFILE_LINKEDIN=https://www.linkedin.com/in/imad-lhannouni-b2429a340/
+# Imad Lhannouni
 
-PROFILE_ROLE=Software Engineering Student @1337 (42 Network) · Aspiring DevOps Engineer
-PROFILE_TAGLINE=Learning DevOps fundamentals (Linux, Docker, Kubernetes, CI/CD).
-PROFILE_GOAL=Build a strong DevOps foundation to launch my own company and deliver scalable, cloud-native solutions.
-PROFILE_NOW=Working on 42 Projects. Practicing DevOps pipelines and containerization on KodeKloud.
+**Junior DevOps / Cloud Engineer | Infrastructure • Automation • Reliability**
 
-PROJECT1_NAME=Minishell
-PROJECT1_DESC=Unix-like shell implementation from scratch (C, processes, pipes, signals).
-PROJECT1_LINK=https://github.com/Imadlhannouni/minishell
+I build and document hands-on infrastructure projects, from Linux and containerized services to Kubernetes, CI/CD and observability. My focus is making deployments repeatable and systems easier to operate.
 
-PROJECT2_NAME=Born2beroot
-PROJECT2_DESC=System administration & virtualization project focusing on Linux security, users, and services.
-PROJECT2_LINK=https://github.com/Imadlhannouni/born2beroot
-====================================================================== -->
+[LinkedIn](https://www.linkedin.com/in/imad-lhannouni-b2429a340/) · [GitHub projects](https://github.com/Imadlhannouni?tab=repositories)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&pause=1200&center=true&vCenter=true&width=820&lines=Hi%2C+I'm+Imad+Lhannouni+%F0%9F%91%8B;Software+Engineering+Student+%4042;Aspiring+DevOps+Engineer;Learning+Linux%2C+Docker%2C+Kubernetes+on+KodeKloud" />
-</p>
+## Featured DevOps projects
 
-<p align="center">
-  <a href="https://github.com/Imadlhannouni?tab=followers"><img src="https://img.shields.io/github/followers/Imadlhannouni?style=for-the-badge"></a>
-  <a href="mailto:lhannouni05@gmail.com"><img src="https://img.shields.io/badge/Email-lhannouni05%40gmail.com-7c3aed?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/imad-lhannouni-b2429a340/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
+| Project | What it demonstrates |
+| --- | --- |
+| [K3s Cluster with Terraform & libvirt](https://github.com/Imadlhannouni/K3sCluster-Terraform-libvirt) | Infrastructure as Code: provision a K3s server and configurable worker nodes on KVM/libvirt, automate setup with cloud-init, configure networking and SSH. |
+| [ZeroOps Workshop](https://github.com/Imadlhannouni/ZeroOps-workshop) | A Docker and Kubernetes training platform with a FastAPI server, Textual terminal client and local exercise validation using Docker and kubectl. |
+| [Inception](https://github.com/Imadlhannouni/Inception) | Multi-container web infrastructure using Docker Compose, Nginx, WordPress, MariaDB, Redis, isolated networks and persistent storage. |
+| [Born2beroot](https://github.com/Imadlhannouni/Born2beroot) | Linux system administration fundamentals: virtualization, LVM, SSH, firewall, user permissions, sudo and Bash monitoring. |
 
----
+## Technical focus
 
-## 👋 About Me
-- 🎓 **Software Engineering Student @1337 (42 Network) · Aspiring DevOps Engineer**
-- 🎯 Goal: **Build a strong DevOps foundation to launch my own company and deliver scalable, cloud-native solutions**
-- 🔭 Currently: **Working on 42 Projects (Minishell, Born2beroot...). Practicing DevOps pipelines and containerization on KodeKloud**
+- **Cloud & containers:** AWS EC2, Docker, Docker Compose, Kubernetes (K3s), Helm
+- **Infrastructure & delivery:** Terraform, cloud-init, Git, GitHub Actions, CI/CD
+- **Systems & networking:** Linux, KVM/libvirt, Nginx, DNS, SSH, TLS
+- **Observability:** Prometheus, Grafana, ELK
+- **Development:** Bash, Python, Java/Spring Boot, C, SQL, PostgreSQL
 
----
+## Background
 
-## 🚀 Featured Projects
-- **Minishell** → Unix-like shell implementation from scratch (C, processes, pipes, signals)  
-  🔗 [View Project](https://github.com/Imadlhannouni/minishell)
+Engineering studies in Systems, Networks & Cloud at SUP MTI (degree expected July 2027) · 42 Network Common Core completed · Software development internship at ONCF.
 
-- **Born2beroot** → System administration & virtualization project focusing on Linux security, users, and services  
-  🔗 [View Project](https://github.com/Imadlhannouni/born2beroot)
-
----
-
-## 🧰 Tech Stack
-`C` · `Java` · `C++` · `MySql` · `Docker` · `Linux`
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Imadlhannouni&show_icons=true&theme=transparent&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imadlhannouni&layout=compact&theme=transparent" />
-</p>
-
----
-
-## 🤝 Connect
-📫 lhannouni05@gmail.com  
-🐙 [github.com/Imadlhannouni](https://github.com/Imadlhannouni)  
-💼 [LinkedIn](https://www.linkedin.com/in/imad-lhannouni-b2429a340/)
+I'm interested in DevOps, cloud, infrastructure and platform engineering opportunities.
