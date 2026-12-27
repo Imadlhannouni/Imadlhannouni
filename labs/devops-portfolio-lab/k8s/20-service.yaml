@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: devops-portfolio-lab
+  namespace: devops-lab
+spec:
+  type: ClusterIP
+  selector:
+    app: devops-portfolio-lab
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http

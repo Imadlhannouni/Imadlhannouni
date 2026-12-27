@@ -1,0 +1,49 @@
+name: DevOps portfolio lab CI
+
+"on":
+  push:
+    paths:
+      - 'labs/devops-portfolio-lab/**'
+      - '.github/workflows/devops-portfolio-lab.yml'
+  pull_request:
+    paths:
+      - 'labs/devops-portfolio-lab/**'
+      - '.github/workflows/devops-portfolio-lab.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: labs/devops-portfolio-lab
+
+jobs:
+  test-build-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install development dependencies
+        run: python -m pip install -r requirements-dev.txt
+      - name: Lint
+        run: ruff check .
+      - name: Unit and API tests
+        run: python -m unittest discover -s tests -v
+      - name: Static configuration checks
+        run: python scripts/check_config.py
+      - name: Validate Compose configuration
+        run: docker compose config --quiet
+      - name: Build container
+        run: docker build -t devops-portfolio-lab:ci .
+      - name: Smoke test as non-root user
+        run: |
+          docker run -d --name lab-ci -p 127.0.0.1:18000:8000 devops-portfolio-lab:ci
+          trap 'docker logs lab-ci; docker rm -f lab-ci' EXIT
+          curl --fail --show-error --silent --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:18000/readyz
+          curl --fail --show-error --silent http://127.0.0.1:18000/api/hello/ci
+          curl --fail --show-error --silent http://127.0.0.1:18000/metrics | grep -F 'lab_http_requests_total'
+          test "$(docker exec lab-ci id -u)" = "10001"

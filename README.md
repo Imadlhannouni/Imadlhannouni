@@ -15,6 +15,10 @@ I build and document hands-on infrastructure projects, from Linux and containeri
 | [Inception](https://github.com/Imadlhannouni/Inception) | Multi-container web infrastructure using Docker Compose, Nginx, WordPress, MariaDB, Redis, isolated networks and persistent storage. |
 | [Born2beroot](https://github.com/Imadlhannouni/Born2beroot) | Linux system administration fundamentals: virtualization, LVM, SSH, firewall, user permissions, sudo and Bash monitoring. |
 
+## Current learning lab
+
+[DevOps Portfolio Lab](labs/devops-portfolio-lab/) · Independent AI-assisted starter project for hands-on CI, Docker, Kubernetes and monitoring practice. See its verification record and exercises for what is tested and what remains to run locally.
+
 ## Technical focus
 
 - **Cloud & containers:** AWS EC2, Docker, Docker Compose, Kubernetes (K3s), Helm
